@@ -1,0 +1,16 @@
+Paracetamol 5.00
+Famotidine 50.00
+Omeprazole 45.00
+Omeprazole 40.00
+Omeprazole 50.00
+Bacitracin 30.00
+Clotrimazole 60.00
+Clotrimazole 50.00
+Miconazole 65.00
+Ibuprofen 20.00
+Naproxene 15.00
+Capsaicine 25.00
+Hydrocortisone 45.00
+Permethrine 35.00
+Humulinoxin 75.00
+Nizatidine 20.00

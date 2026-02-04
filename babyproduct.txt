@@ -1,0 +1,8 @@
+Formula(Milk) 950.00
+Diapers(Medium) 550.00
+Diapers(Large) 600.00
+Baby-wipes 230.00 
+Baby-feeder 420.00 
+Cerelac-Rice 400.00 
+Infant-Milk 3200.00 
+Milk-Formula 690.00 

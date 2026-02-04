@@ -1,0 +1,11 @@
+# depslib dependency file v1.0
+1684937433 source:c:\users\joy\desktop\lab project\main.c
+	<stdio.h>
+	<conio.h>
+	<string.h>
+	<windows.h>
+	<malloc.h>
+	<stdlib.h>
+	<time.h>
+	<stdbool.h>
+
